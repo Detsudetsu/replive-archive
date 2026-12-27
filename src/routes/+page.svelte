@@ -1374,7 +1374,7 @@
 	.recent-media-tile { position: relative; min-width: 0; height: auto; aspect-ratio: 1; flex: 1; padding: 0; overflow: hidden; border: 0; border-right: 1px solid #fff; background: #ededed; cursor: pointer; }
 	.recent-media-tile:last-child { border-right: 0; }
 	.recent-media-tile img, .recent-media-tile video { display: block; width: 100%; height: 100%; object-fit: cover; }
-	.recent-media-tile .preview-duration { top: auto; right: 2px; bottom: 2px; left: auto; transform: none; background-color: #33333333; padding: 2px 6px; border-radius: 12px;}
+	.recent-media-tile .preview-duration { top: auto; right: 2px; bottom: 2px; left: auto; transform: none; background-color: #33333333; padding: 2px 6px; border-radius: 12px; }
 	.media-placeholder { position: absolute; inset: 0; background: #ededed; }
 	.card-box-row { margin-top: 12px; }
 	.album-page { overscroll-behavior: contain; }
@@ -1382,7 +1382,7 @@
 	.album-tile { position: relative; display: block; width: 100%; aspect-ratio: 1; padding: 0; overflow: hidden; border: 0; background: #ededed; cursor: pointer; }
 	.album-tile img, .album-tile video { display: block; width: 100%; height: 100%; object-fit: cover; }
 	.album-tile.media-missing { background: #ededed; }
-	.album-tile .preview-duration { top: auto; right: 7px; bottom: 7px; left: auto; transform: none; }
+	.album-tile .preview-duration { top: auto; left: 7px; bottom: 7px; right: auto; transform: none; background-color: #33333333; padding: 2px 6px; border-radius: 12px; }
 	.album-icon { width: auto; height: 1.2rem; }
 	.inverted-icon { filter: invert(1); }
 	.settings-panel { z-index: 5; position: absolute; top: 60px; right: 12px; left: 12px; max-height: calc(100dvh - 130px); overflow-y: auto; padding: 19px; border: 1px solid #e6e6e6; border-radius: 17px; background: #fff; box-shadow: 0 12px 40px #00000025; }
