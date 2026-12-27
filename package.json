@@ -1,0 +1,38 @@
+{
+	"name": "replive-archive",
+	"version": "0.0.1",
+	"private": true,
+	"type": "module",
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	},
+	"scripts": {
+		"dev": "vite dev",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+	},
+	"devDependencies": {
+		"@sveltejs/adapter-auto": "^8.0.1",
+		"@sveltejs/adapter-cloudflare": "^10.1.0",
+		"@sveltejs/kit": "^3.2.0",
+		"@sveltejs/vite-plugin-svelte": "^7.3.1",
+		"@types/sql.js": "^1.16.1",
+		"cf": "^1.4.0",
+		"svelte": "^5.57.3",
+		"svelte-check": "^4.8.2",
+		"typescript": "^6.0.3",
+		"vite": "^8.3.8",
+		"wrangler": "^4.177.0"
+	},
+	"dependencies": {
+		"sql.js": "^1.17.0"
+	},
+	"allowScripts": {
+		"esbuild@0.28.2": true,
+		"workerd@1.20261217.1": true
+	}
+}
